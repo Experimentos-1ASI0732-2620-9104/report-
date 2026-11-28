@@ -37,7 +37,7 @@
   <li>
     <strong>Experimentación.</strong> El Capítulo VIII convirtió las preguntas abiertas del negocio en experimentos
     medibles. Las dos preguntas de mayor puntaje del Question Backlog atacan directamente el Problem Statement: un banner
-    de alertas críticas en la web (EXP-01, medido con el MTTA) y las notificaciones push en la aplicación móvil (EXP-02,
+    de alertas críticas en la web (E01, medido con el MTTA) y las notificaciones push en la aplicación móvil (E02,
     medido con el porcentaje de alertas reconocidas en 15 minutos). Esta última responde al assumption de que los
     responsables de calidad no permanecen todo el tiempo en las instalaciones. Cada experimento tiene hipótesis nula y
     alternativa, tamaño de muestra calculado (α = 0.05, potencia 80 %) y un tracking plan, y quedó traducido en 13 ítems
@@ -60,7 +60,7 @@
     del backend), porque sin ella no es posible medir ningún experimento ni operar el monitoreo continuo.
   </li>
   <li>
-    Ejecutar EXP-01 antes que EXP-02, como se definió en el Capítulo VIII, para no exponer a los mismos usuarios a dos
+    Ejecutar E01 antes que E02, como se definió en el Capítulo VIII, para no exponer a los mismos usuarios a dos
     experimentos sobre la atención de alertas al mismo tiempo.
   </li>
   <li>
@@ -73,7 +73,7 @@
   </li>
   <li>
     Para el roadmap de los productos: implementar las notificaciones push en la aplicación móvil (hoy pendientes) y
-    usar los resultados de EXP-01 a EXP-03 para decidir qué variantes se adoptan de forma definitiva en la web, la
+    usar los resultados de E01 a E03 para decidir qué variantes se adoptan de forma definitiva en la web, la
     aplicación móvil y la Landing Page.
   </li>
 </ul>
