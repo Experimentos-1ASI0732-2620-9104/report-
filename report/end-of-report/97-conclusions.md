@@ -80,8 +80,24 @@
 
 ## Video App Validation
 
-[POR COMPLETAR: resumen del video de validación de la aplicación, URL de la versión publicada, duración y captura
-representativa.]
+<p>
+El video de validación reúne las sesiones en las que representantes de los dos segmentos objetivo revisaron los
+dispositivos IoT, la Frontend Web Application y la Mobile Application de QualiTrack. En cada sesión el entrevistado
+recorrió el dashboard, los perfiles ambientales, las alertas, el generador de reportes y la app móvil, y comentó cómo
+usaría cada pantalla en su trabajo diario. El registro de cada entrevista, con su inicio en el video, su duración y su
+resumen, se presenta en la sección 6.3.2.
+</p>
+
+| Campo | Detalle |
+|---|---|
+| Contenido | Entrevistas de validación con responsables de calidad y supervisión y con personal operativo de laboratorios y almacenes |
+| Duración | 24:40 |
+| URL | <a href="https://shorturl.fm/d7yHE">https://shorturl.fm/d7yHE</a> |
+
+<p align="center">
+  <img src="../../assets/img/chapter-vi/validation-interviews/ricardo-melendrez.png" alt="Captura del video de validación de QualiTrack" width="90%">
+</p>
+<p align="center"><em>Figura. Captura del video de validación: entrevista con un responsable de control de calidad.</em></p>
 
 ## Video About-the-Team
 
