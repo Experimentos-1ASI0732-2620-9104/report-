@@ -179,6 +179,7 @@
 * [8.6. To-Be Software Platform Pre-launch](../main-content/8.6-to-be-software-platform-pre-launch.md)
     * [8.6.1. About-the-Product Intro Video](../main-content/8.6-to-be-software-platform-pre-launch.md)
     * [8.6.2. Resumen usando Gees FrameWork](../main-content/8.6-to-be-software-platform-pre-launch.md)
+* [Matriz de Evaluación Ética y de Impacto](../main-content/8.6-to-be-software-platform-pre-launch.md)
 
 ## Conclusiones
 * [Conclusiones y recomendaciones](../end-of-report/97-conclusions.md)
