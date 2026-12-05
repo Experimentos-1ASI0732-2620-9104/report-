@@ -37,11 +37,12 @@
   <li>
     <strong>Experimentación.</strong> El Capítulo VIII convirtió las preguntas abiertas del negocio en experimentos
     medibles. Las dos preguntas de mayor puntaje del Question Backlog atacan directamente el Problem Statement: un banner
-    de alertas críticas en la web (E01, medido con el MTTA) y las notificaciones push en la aplicación móvil (E02,
-    medido con el porcentaje de alertas reconocidas en 15 minutos). Esta última responde al assumption de que los
-    responsables de calidad no permanecen todo el tiempo en las instalaciones. Cada experimento tiene hipótesis nula y
-    alternativa, tamaño de muestra calculado (α = 0.05, potencia 80 %) y un tracking plan, y quedó traducido en 13 ítems
-    del To-Be Product Backlog (38 story points).
+    de alertas críticas en la web (E01) y una tarjeta de alertas críticas al inicio de la aplicación móvil (E02), ambos
+    medidos con el tiempo hasta reconocer una alerta crítica. Esta última responde al assumption de que los responsables
+    de calidad no permanecen todo el tiempo en las instalaciones. Como todavía no hay laboratorios piloto con volumen
+    suficiente para pruebas A/B, cada experimento se diseñó como prueba con usuarios en los entornos de pruebas, con
+    hipótesis nula y alternativa, una regla de decisión fijada antes de la prueba y un plan de recolección, y quedó
+    traducido en 16 ítems del To-Be Product Backlog (40 story points).
   </li>
   <li>
     <strong>Responsabilidad ética.</strong> Los experimentos se diseñaron para que ninguna condición de control quite
@@ -72,9 +73,8 @@
     solo de forma local, y automatizar la distribución del APK de la aplicación móvil.
   </li>
   <li>
-    Para el roadmap de los productos: implementar las notificaciones push en la aplicación móvil (hoy pendientes) y
-    usar los resultados de E01 a E03 para decidir qué variantes se adoptan de forma definitiva en la web, la
-    aplicación móvil y la Landing Page.
+    Para el roadmap de los productos: usar los resultados de E01 a E10 para decidir qué variantes se adoptan de forma
+    definitiva en la web, la aplicación móvil y la Landing Page.
   </li>
 </ul>
 
